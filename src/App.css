@@ -513,6 +513,12 @@ section { padding: 100px 60px; }
   box-shadow: 4px 0 28px rgba(24, 119, 242, 0.08);
 }
 .contact-card.fb::after { background: linear-gradient(to bottom, #1877f2, #0d55c0); }
+.contact-card.li:hover {
+  border-color: rgba(10, 102, 194, 0.35);
+  background: rgba(10, 102, 194, 0.05);
+  box-shadow: 4px 0 28px rgba(10, 102, 194, 0.08);
+}
+.contact-card.li::after { background: linear-gradient(to bottom, #0a66c2, #004182); }
 .contact-card.vb:hover {
   border-color: rgba(115, 75, 197, 0.35);
   background: rgba(115, 75, 197, 0.05);
@@ -526,6 +532,7 @@ section { padding: 100px 60px; }
 }
 .cc-icon.gold { background: rgba(201, 150, 10, 0.12); }
 .cc-icon.blue { background: rgba(24, 119, 242, 0.12); }
+.cc-icon.linkedin { background: rgba(10, 102, 194, 0.12); }
 .cc-icon.purple { background: rgba(115, 75, 197, 0.12); }
 .cc-icon svg { width: 22px; height: 22px; }
 
@@ -536,6 +543,7 @@ section { padding: 100px 60px; }
 }
 .cc-label.gold { color: var(--gold-2); }
 .cc-label.blue { color: #5b9bf8; }
+.cc-label.linkedin { color: #51a8ff; }
 .cc-label.purple { color: #9c77e8; }
 .cc-value { font-size: 0.9rem; color: var(--off-white); font-weight: 400; }
 
